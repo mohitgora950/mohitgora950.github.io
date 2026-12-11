@@ -571,6 +571,22 @@ em { font-style: normal; color: var(--ember-2); }
 .v-edu { background: radial-gradient(circle at 50% 50%, rgba(217, 164, 65, .25), transparent 60%), linear-gradient(160deg, #2a2112, #15110a); color: var(--gold-2); }
 .v-sign { background: radial-gradient(circle at 50% 50%, rgba(232, 112, 58, .25), transparent 60%), linear-gradient(160deg, #2a170f, #140c08); color: var(--ember-2); }
 .v-daily { background: radial-gradient(circle at 50% 50%, rgba(155, 140, 255, .28), transparent 60%), linear-gradient(160deg, #1a1733, #0d0c1a); color: #c9c0ff; }
+.v-portal { background: radial-gradient(circle at 50% 50%, rgba(94, 200, 170, .26), transparent 60%), linear-gradient(160deg, #10261f, #0a1411); color: #9fe3cf; }
+.pv-feed {
+  position: relative; z-index: 2; display: grid; gap: 10px; width: min(78%, 280px);
+  transform: translateZ(50px) rotate(-4deg); animation: float 6s ease-in-out infinite;
+}
+.pv-feed span {
+  display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 14px;
+  background: rgba(10, 20, 17, .75); border: 1px solid rgba(159, 227, 207, .4); box-shadow: 0 0 30px -14px currentColor;
+}
+.pv-feed span em { flex: 1; font-style: normal; font-size: .82rem; color: #d6f3ea; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pv-feed span b { font-family: var(--f-mono); font-size: .66rem; padding: 3px 8px; border-radius: 999px; background: rgba(94, 200, 170, .18); border: 1px solid currentColor; }
+.pv-bell {
+  position: absolute; right: 14%; bottom: 18%; z-index: 3; display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%;
+  font-size: 1.3rem; background: rgba(94, 200, 170, .18); border: 1px solid currentColor; box-shadow: 0 0 30px -6px currentColor;
+  animation: pulseLock 2.4s ease-in-out infinite;
+}
 .pv-phone {
   position: relative; z-index: 2; display: grid; grid-template-columns: repeat(2, 44px); gap: 10px; padding: 34px 16px 22px;
   border-radius: 26px; background: #12122a; border: 2px solid currentColor;
